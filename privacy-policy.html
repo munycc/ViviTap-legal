@@ -34,7 +34,7 @@
 <div class="container">
   <header>
     <h1>ViviTap – Privacy Policy</h1>
-    <p id="header-date">Last updated: October 2026</p>
+    <p id="header-date">Last updated: December 2026</p>
   </header>
 
   <nav>
@@ -73,6 +73,9 @@
       <li>Delivery status of messages: whether a message has reached the recipient's device, and whether it has been heard (by a helpee) or seen on screen (by a helper), with the time of each step</li>
       <li>Button usage statistics (frequency of use per button)</li>
       <li>Voice and video calls between connected users. The call itself, sound and image, is transmitted live and is never recorded. A short call record (caller, recipient, time, status, duration and whether it was a video call) is kept for at most 24 hours, together with a counter of the call minutes used each month. During a call, a helpee can send buttons from their grid: the button's text, emoji and voice clip are passed live to the other person and are not stored.</li>
+      <li>Photos and links that a helper sends to a helpee's “Received” box: the photo, or the web address with its title and preview image. The 30 most recent items are kept for each helpee.</li>
+      <li>Questions with answer choices sent by a helper, with an optional photo for each answer. Copies of these photos are deleted automatically after 7 days.</li>
+      <li>The helpee's board history: each time the board changes, a copy is saved with the time and the name of the person who saved it. The 10 most recent copies are kept.</li>
     </ul>
     <h3>2.3 Technical Data</h3>
     <ul>
@@ -98,6 +101,9 @@
       <li>To connect voice and video calls between connected users, and to count call minutes against the limits of each plan (a minute of video counts as two)</li>
       <li>To store and play back voice recordings: button recordings on the device that plays them, voice messages on the recipient’s device</li>
       <li>To show the sender whether a message has been received, heard or seen, and to show connected contacts whether you are currently using the app</li>
+      <li>To let a helper, when the helpee (or their guardian) has authorised it, view and edit the helpee's board from their own device, and to restore an earlier version of the board</li>
+      <li>To show a preview of links sent to the “Received” box: our server opens the link to read its title and image. The website sees a visit from our server, not from the user's device</li>
+      <li>To suggest photos for buttons and answers: the search word (usually the button's label) is sent by our server to Pixabay, without any information about the user</li>
       <li>To restore your preferences across sessions</li>
       <li>To manage subscriptions and enforce plan limits</li>
       <li>To monitor app stability and fix crashes</li>
@@ -117,13 +123,15 @@
 
     <h2>5. Third-Party Services</h2>
     <h3>5.1 Firebase (Google LLC)</h3>
-    <p>We use Firebase Authentication, Firestore, Firebase Storage, Firebase Cloud Messaging, and Firebase Crashlytics. User data (Firestore, Storage) is stored on servers located in <strong>europe-west3 (Frankfurt, Germany)</strong>. Cloud Functions are deployed in europe-west1 (Belgium) and process data transiently without storing it. Crash reports may contain device type, OS version, and anonymized stack traces. More information: <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></p>
+    <p>We use Firebase Authentication, Firestore, Firebase Storage, Firebase Cloud Messaging, and Firebase Crashlytics. User data (Firestore, Storage) is stored on servers located in <strong>europe-west3 (Frankfurt, Germany)</strong>. Cloud Functions are deployed in europe-west1 (Belgium) and process data transiently without storing it. Crash reports may contain device type, OS version, and anonymized stack traces, and, when a call is interrupted, a technical log of the call (connection events, the time of the call), without names or usernames. More information: <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></p>
     <h3>5.2 Google Sign-In (Google LLC)</h3>
     <p>If you choose to sign in with Google, your Google account email address and a Google-issued identifier are used solely for authentication purposes. More information: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
     <h3>5.3 RevenueCat (RevenueCat Inc.)</h3>
     <p>We use RevenueCat to manage in-app subscriptions. RevenueCat processes your subscription status, purchase history, and an anonymized user identifier. Payments are handled by Google Play. RevenueCat applies SCCs for EU data transfers. More information: <a href="https://www.revenuecat.com/privacy" target="_blank">revenuecat.com/privacy</a></p>
     <h3>5.4 LiveKit (LiveKit Inc.)</h3>
     <p>We use LiveKit to carry voice and video calls between connected users. Our LiveKit project is hosted in the <strong>European Union (Frankfurt, Germany)</strong>. LiveKit relays the call audio and video in real time and does not store them: calls are never recorded. Each participant is identified to LiveKit by an opaque technical identifier, never by name or email address; the name of the call room, however, contains the usernames of both participants. LiveKit keeps technical session data (when a call took place, the room name and the participants' identifiers) under its Data Processing Addendum. To keep calls fast, the audio and video may be routed through the nearest LiveKit server, which can be outside the EU; they are encrypted in transit and never stored there.</p>
+    <h3>5.5 Pixabay (Pixabay GmbH, Germany)</h3>
+    <p>When you look for a photo for a button or an answer, our server sends the search word to Pixabay and receives photos in return. Pixabay receives no account details, username or device identifier. Photos you choose are copied into ViviTap's storage. More information: <a href="https://pixabay.com/service/privacy/" target="_blank">pixabay.com/service/privacy</a></p>
 
     <h2>6. Data Retention</h2>
     <ul>
@@ -133,6 +141,9 @@
       <li>Button voice recordings: retained as long as the button exists; deleted when you delete the button or your account</li>
       <li>Push tokens: deleted upon account deletion</li>
       <li>Calls: the sound and image of calls are never stored. Call records are deleted automatically within 24 hours. The monthly counter of call minutes is kept as long as the account is active. Anonymous monthly statistics (number and length of calls, without any identifier) may be kept indefinitely.</li>
+      <li>“Received” box: the 30 most recent photos and links per helpee; older ones are deleted automatically, and all of them when either account is deleted</li>
+      <li>Answer photos for questions: deleted automatically after 7 days</li>
+      <li>Board history: the 10 most recent versions; deleted together with the account</li>
       <li>Crash reports: retained by Firebase Crashlytics for up to 90 days</li>
       <li>Consent records: retained for the duration of the account plus 3 years after deletion (GDPR Art. 7)</li>
       <li>Subscription history: retained by RevenueCat per their own retention policy and legal obligations</li>
@@ -188,6 +199,9 @@
       <li>Statut de remise des messages : le fait qu'un message est arrivé sur l'appareil du destinataire, puis qu'il a été entendu (par une personne aidée) ou vu à l'écran (par un aidant), avec l'heure de chacune de ces étapes</li>
       <li>Statistiques d'utilisation des boutons</li>
       <li>Appels audio et vidéo entre utilisateurs connectés. L'appel lui-même, son et image, est transmis en direct et n'est jamais enregistré. Une courte trace de l'appel (appelant, destinataire, heure, statut, durée et s'il s'agissait d'un appel vidéo) est conservée 24 heures au plus, ainsi qu'un compteur des minutes d'appel utilisées chaque mois. Pendant un appel, une personne aidée peut envoyer des boutons de sa grille : le texte, l'emoji et le clip vocal du bouton sont transmis en direct à l'autre personne et ne sont pas conservés.</li>
+      <li>Photos et liens qu'un aidant envoie dans la boîte « Reçus » d'une personne aidée : la photo, ou l'adresse web avec son titre et son image d'aperçu. Les 30 éléments les plus récents sont conservés pour chaque personne aidée.</li>
+      <li>Questions à choix envoyées par un aidant, avec une photo facultative pour chaque réponse. Les copies de ces photos sont supprimées automatiquement au bout de 7 jours.</li>
+      <li>Historique de la grille de la personne aidée : à chaque modification de la grille, une copie est enregistrée avec l'heure et le nom de la personne qui l'a enregistrée. Les 10 copies les plus récentes sont conservées.</li>
     </ul>
     <h3>2.3 Données techniques</h3>
     <ul>
@@ -213,6 +227,9 @@
       <li>Établir les appels audio et vidéo entre utilisateurs connectés, et décompter les minutes d'appel selon les limites de chaque palier (une minute de vidéo compte pour deux)</li>
       <li>Stockage et lecture des enregistrements vocaux : clips de boutons sur l’appareil qui les joue, messages vocaux sur l’appareil du destinataire</li>
       <li>Indiquer à l’expéditeur si son message a été reçu, entendu ou vu, et à vos contacts si vous utilisez l’application en ce moment</li>
+      <li>Permettre à un aidant, lorsque la personne aidée (ou son représentant légal) l'y a autorisé, de consulter et de modifier la grille de la personne aidée depuis son propre appareil, et de rétablir une version antérieure de la grille</li>
+      <li>Afficher un aperçu des liens envoyés dans la boîte « Reçus » : notre serveur ouvre le lien pour en lire le titre et l'image. Le site web voit une visite de notre serveur, pas de l'appareil de l'utilisateur</li>
+      <li>Proposer des photos pour les boutons et les réponses : le mot recherché (en général le libellé du bouton) est envoyé par notre serveur à Pixabay, sans aucune information sur l'utilisateur</li>
       <li>Restauration des préférences</li>
       <li>Gestion des abonnements et limites</li>
       <li>Stabilité de l'application</li>
@@ -232,13 +249,15 @@
 
     <h2>5. Services tiers</h2>
     <h3>5.1 Firebase (Google LLC)</h3>
-    <p>Authentification, base de données, stockage, notifications, crash reporting. Données stockées en <strong>europe-west3 (Francfort, Allemagne)</strong>. Cloud Functions en europe-west1 (Belgique). <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></p>
+    <p>Authentification, base de données, stockage, notifications, crash reporting. Données stockées en <strong>europe-west3 (Francfort, Allemagne)</strong>. Cloud Functions en europe-west1 (Belgique). Les rapports de crash peuvent contenir le type d'appareil, la version du système et des traces techniques anonymisées, ainsi que, lorsqu'un appel est interrompu, un journal technique de l'appel (événements de connexion, heure de l'appel), sans nom ni identifiant d'utilisateur. <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></p>
     <h3>5.2 Google Sign-In (Google LLC)</h3>
     <p>Si vous choisissez la connexion Google, votre email et identifiant Google sont utilisés uniquement pour l'authentification. <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
     <h3>5.3 RevenueCat (RevenueCat Inc.)</h3>
     <p>Gestion des abonnements. RevenueCat traite le statut d'abonnement, l'historique d'achats et un identifiant anonymisé. Les paiements sont gérés par Google Play. SCCs applicables. <a href="https://www.revenuecat.com/privacy" target="_blank">revenuecat.com/privacy</a></p>
     <h3>5.4 LiveKit (LiveKit Inc.)</h3>
     <p>Nous utilisons LiveKit pour transmettre les appels audio et vidéo entre utilisateurs connectés. Notre projet LiveKit est hébergé dans l'<strong>Union européenne (Francfort, Allemagne)</strong>. LiveKit relaie le son et l'image de l'appel en temps réel et ne les conserve pas : les appels ne sont jamais enregistrés. Chaque participant est identifié auprès de LiveKit par un identifiant technique opaque, jamais par son nom ni son adresse email ; le nom de la salle d'appel contient en revanche les identifiants (usernames) des deux participants. LiveKit conserve des données techniques de session (quand un appel a eu lieu, le nom de la salle et les identifiants des participants) dans le cadre de son accord de traitement des données (DPA). Pour que les appels restent fluides, le son et l'image peuvent passer par le serveur LiveKit le plus proche, qui peut se trouver hors de l'UE ; ils sont chiffrés pendant le transport et n'y sont jamais stockés.</p>
+    <h3>5.5 Pixabay (Pixabay GmbH, Allemagne)</h3>
+    <p>Lorsque vous cherchez une photo pour un bouton ou une réponse, notre serveur envoie le mot recherché à Pixabay et reçoit des photos en retour. Pixabay ne reçoit ni données de compte, ni nom d'utilisateur, ni identifiant d'appareil. Les photos que vous choisissez sont copiées dans le stockage de ViviTap. Plus d'informations : <a href="https://pixabay.com/service/privacy/" target="_blank">pixabay.com/service/privacy</a></p>
 
     <h2>6. Conservation des données</h2>
     <ul>
@@ -248,6 +267,9 @@
       <li>Enregistrements vocaux des boutons : conservés aussi longtemps que le bouton existe ; supprimés lorsque vous supprimez le bouton ou votre compte</li>
       <li>Tokens push : supprimés à la suppression du compte</li>
       <li>Appels : le son et l'image des appels ne sont jamais conservés. Les traces d'appel sont supprimées automatiquement sous 24 heures. Le compteur mensuel de minutes d'appel est conservé tant que le compte est actif. Des statistiques mensuelles anonymes (nombre et durée des appels, sans aucun identifiant) peuvent être conservées sans limite.</li>
+      <li>Boîte « Reçus » : les 30 photos et liens les plus récents par personne aidée ; les plus anciens sont supprimés automatiquement, et tous lorsque l'un des deux comptes est supprimé</li>
+      <li>Photos des réponses aux questions : supprimées automatiquement au bout de 7 jours</li>
+      <li>Historique de la grille : les 10 versions les plus récentes ; supprimées avec le compte</li>
       <li>Rapports de crash : 90 jours (politique Firebase Crashlytics)</li>
       <li>Enregistrements de consentement : durée du compte + 3 ans après suppression (Art. 7 RGPD)</li>
       <li>Historique RevenueCat : selon leurs obligations légales et fiscales</li>
@@ -303,6 +325,9 @@
       <li>Zustellstatus der Nachrichten: ob eine Nachricht auf dem Gerät des Empfängers angekommen ist und ob sie gehört (von einer betreuten Person) oder auf dem Bildschirm gesehen (von einem Helfer) wurde, jeweils mit Uhrzeit</li>
       <li>Nutzungsstatistiken der Schaltflächen</li>
       <li>Sprach- und Videoanrufe zwischen verbundenen Nutzern. Der Anruf selbst, Ton und Bild, wird live übertragen und niemals aufgezeichnet. Ein kurzer Anrufdatensatz (Anrufer, Empfänger, Uhrzeit, Status, Dauer und ob es ein Videoanruf war) wird höchstens 24 Stunden gespeichert, zusammen mit einem Zähler der monatlich genutzten Anrufminuten. Während eines Anrufs kann eine betreute Person Schaltflächen aus ihrem Raster senden: Text, Emoji und Sprachclip der Schaltfläche werden live an die andere Person übertragen und nicht gespeichert.</li>
+      <li>Fotos und Links, die ein Helfer in das Fach „Empfangen“ einer betreuten Person sendet: das Foto bzw. die Webadresse mit Titel und Vorschaubild. Für jede betreute Person werden die 30 neuesten Elemente aufbewahrt.</li>
+      <li>Fragen mit Antwortmöglichkeiten, die ein Helfer sendet, mit einem optionalen Foto für jede Antwort. Kopien dieser Fotos werden nach 7 Tagen automatisch gelöscht.</li>
+      <li>Verlauf des Rasters der betreuten Person: Bei jeder Änderung des Rasters wird eine Kopie mit Uhrzeit und dem Namen der speichernden Person gesichert. Die 10 neuesten Kopien werden aufbewahrt.</li>
     </ul>
     <h3>2.3 Technische Daten</h3>
     <ul>
@@ -328,6 +353,9 @@
       <li>Herstellung von Sprach- und Videoanrufen zwischen verbundenen Nutzern und Zählung der Anrufminuten gemäß den Grenzen des jeweiligen Tarifs (eine Videominute zählt doppelt)</li>
       <li>Speicherung und Wiedergabe von Sprachaufnahmen: Schaltflächenaufnahmen auf dem Gerät, das sie abspielt, Sprachnachrichten auf dem Gerät des Empfängers</li>
       <li>Dem Absender anzeigen, ob seine Nachricht angekommen ist, gehört oder gesehen wurde, und Ihren Kontakten, ob Sie die App gerade nutzen</li>
+      <li>Einem Helfer ermöglichen, das Raster der betreuten Person von seinem eigenen Gerät aus anzusehen und zu bearbeiten, sofern die betreute Person (oder ihr gesetzlicher Vertreter) dies erlaubt hat, und eine frühere Version des Rasters wiederherzustellen</li>
+      <li>Eine Vorschau der Links im Fach „Empfangen“ anzeigen: Unser Server öffnet den Link, um Titel und Bild zu lesen. Die Website sieht einen Besuch unseres Servers, nicht des Geräts der Nutzerin oder des Nutzers</li>
+      <li>Fotos für Schaltflächen und Antworten vorschlagen: Das Suchwort (meist die Beschriftung der Schaltfläche) wird von unserem Server an Pixabay gesendet, ohne jede Information über die Nutzerin oder den Nutzer</li>
       <li>Wiederherstellung Ihrer Einstellungen</li>
       <li>Verwaltung von Abonnements und Nutzungsgrenzen</li>
       <li>App-Stabilität und Fehlerbehebung</li>
@@ -347,13 +375,15 @@
 
     <h2>5. Drittanbieter</h2>
     <h3>5.1 Firebase (Google LLC)</h3>
-    <p>Authentifizierung, Datenbank, Speicher, Benachrichtigungen, Absturzberichte. Nutzerdaten gespeichert in <strong>europe-west3 (Frankfurt, Deutschland)</strong>. Cloud Functions in europe-west1 (Belgien). <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></p>
+    <p>Authentifizierung, Datenbank, Speicher, Benachrichtigungen, Absturzberichte. Nutzerdaten gespeichert in <strong>europe-west3 (Frankfurt, Deutschland)</strong>. Cloud Functions in europe-west1 (Belgien). Absturzberichte können Gerätetyp, Betriebssystemversion und anonymisierte technische Abläufe enthalten sowie, wenn ein Anruf unterbrochen wird, ein technisches Protokoll des Anrufs (Verbindungsereignisse, Uhrzeit des Anrufs), ohne Namen oder Benutzernamen. <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></p>
     <h3>5.2 Google Sign-In (Google LLC)</h3>
     <p>Bei Google-Anmeldung werden E-Mail und Google-Identifikator ausschließlich zur Authentifizierung verwendet. <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
     <h3>5.3 RevenueCat (RevenueCat Inc.)</h3>
     <p>Abonnementverwaltung. RevenueCat verarbeitet Abonnementstatus, Kaufhistorie und eine anonymisierte Nutzer-ID. Zahlungen erfolgen über Google Play. SCCs gelten. <a href="https://www.revenuecat.com/privacy" target="_blank">revenuecat.com/privacy</a></p>
     <h3>5.4 LiveKit (LiveKit Inc.)</h3>
     <p>Wir nutzen LiveKit, um Sprach- und Videoanrufe zwischen verbundenen Nutzern zu übertragen. Unser LiveKit-Projekt wird in der <strong>Europäischen Union (Frankfurt, Deutschland)</strong> betrieben. LiveKit leitet Ton und Bild des Anrufs in Echtzeit weiter und speichert sie nicht: Anrufe werden niemals aufgezeichnet. Jede teilnehmende Person ist gegenüber LiveKit durch eine nicht sprechende technische Kennung identifiziert, niemals durch Namen oder E-Mail-Adresse; der Name des Anrufraums enthält jedoch die Benutzernamen beider Teilnehmenden. LiveKit speichert technische Sitzungsdaten (wann ein Anruf stattfand, den Raumnamen und die Kennungen der Teilnehmenden) im Rahmen seines Auftragsverarbeitungsvertrags. Damit Anrufe flüssig bleiben, können Ton und Bild über den nächstgelegenen LiveKit-Server geleitet werden, der sich außerhalb der EU befinden kann; sie sind während der Übertragung verschlüsselt und werden dort niemals gespeichert.</p>
+    <h3>5.5 Pixabay (Pixabay GmbH, Deutschland)</h3>
+    <p>Wenn Sie ein Foto für eine Schaltfläche oder eine Antwort suchen, sendet unser Server das Suchwort an Pixabay und erhält Fotos zurück. Pixabay erhält weder Kontodaten noch Benutzernamen oder Gerätekennungen. Die von Ihnen gewählten Fotos werden in den Speicher von ViviTap kopiert. Weitere Informationen: <a href="https://pixabay.com/service/privacy/" target="_blank">pixabay.com/service/privacy</a></p>
 
     <h2>6. Datenspeicherung</h2>
     <ul>
@@ -363,6 +393,9 @@
       <li>Sprachaufnahmen von Schaltflächen: bleiben erhalten, solange die Schaltfläche besteht; gelöscht, wenn Sie die Schaltfläche oder Ihr Konto löschen</li>
       <li>Push-Token: bei Kontolöschung gelöscht</li>
       <li>Anrufe: Ton und Bild der Anrufe werden niemals gespeichert. Anrufdatensätze werden automatisch innerhalb von 24 Stunden gelöscht. Der monatliche Zähler der Anrufminuten bleibt erhalten, solange das Konto aktiv ist. Anonyme Monatsstatistiken (Anzahl und Dauer der Anrufe, ohne jede Kennung) können unbefristet aufbewahrt werden.</li>
+      <li>Fach „Empfangen“: die 30 neuesten Fotos und Links pro betreuter Person; ältere werden automatisch gelöscht, alle, wenn eines der beiden Konten gelöscht wird</li>
+      <li>Antwortfotos zu Fragen: nach 7 Tagen automatisch gelöscht</li>
+      <li>Verlauf des Rasters: die 10 neuesten Versionen; mit dem Konto gelöscht</li>
       <li>Absturzberichte: bis zu 90 Tage (Firebase Crashlytics)</li>
       <li>Einwilligungsnachweise: Kontolaufzeit + 3 Jahre nach Löschung (DSGVO Art. 7)</li>
       <li>RevenueCat-Historie: gemäß deren eigener Aufbewahrungsrichtlinie</li>
@@ -405,7 +438,7 @@
     document.querySelectorAll('.lang-btn').forEach(btn => {
       if (btn.textContent === lang.toUpperCase()) btn.classList.add('active');
     });
-    const dates = { en: 'Last updated: October 2026', fr: 'Dernière mise à jour : octobre 2026', de: 'Letzte Aktualisierung: Oktober 2026' };
+    const dates = { en: 'Last updated: December 2026', fr: 'Dernière mise à jour : décembre 2026', de: 'Letzte Aktualisierung: Dezember 2026' };
     document.getElementById('header-date').textContent = dates[lang];
   }
 
